@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Forms</title>
+</head>
+<body>
+    <div id="container" class = "container">
+        <div id="form-container">
+            <div id="top-heading" style = "color: red">Continental Hotel Reservation Form</div>
+            <div id="table-container">
+                <form>
+                    <table id="table">
+                    <tr id="name-row">
+                        <th id="heading"><p>Name</p></th>
+                        <td>
+                            <label for="name">
+                            <input id="name" placeholder="Enter your name"></input>
+                            </label>
+                        </td>
+                    </tr>
+                    <tr id="email-row">
+                        <th id="heading"><p>Email</p></th>
+                        <td>
+                            <label for="email">
+                            <input id="email" placeholder="Enter your email"></input>
+                            </label>
+                        </td>
+                    </tr>
+                        
+                    <tr id="phone-row">
+                        <th id="heading"><p>Phone number</p></th>
+                        <td>
+                            <label for="phone">
+                            <input id="phone" placeholder="Enter your phone number"></input>
+                            </label>
+                        </td>
+                    </tr>                        
+                    <tr id="time-row">
+                        <th id="heading"><p>Arrival time</p></th>
+                        <td>
+                            <label for="time">
+                            <input id="time" type="time"></input>
+                            </label>
+                        </td>
+                    </tr>
+                    <tr id="departure-row">
+                        <th id="heading"><p>Departure</p></th>
+                        <td>
+                            <label for="departure">
+                            <input id="departure" type="date"></input>
+                            </label>
+                        </td>
+                    </tr>
+                    <tr id="room-row">
+                        <th id="heading"><p>Room No</p></th>
+                        <td id="room-id">
+                            <label for="room1">
+                            <input id="room1" type="radio" name="room"> Single</input>
+                            </label>
+                            <label for="room2">
+                            <input id="room2" type="radio" name="room"> Double</input>
+                            </label>
+                            <label for="room3">
+                            <input id="room3" class="third-item" type="radio" name="room"> Presidential Suite</input>
+                            </label>
+                        </td>
+                    </tr>
+                    <tr id="pref-row">
+                        <th id="heading"><p>Preference</p></th>
+                        <td id = "pref-col">
+                            <label for="pref1">
+                            <input id="pref1" type="checkbox">Non-smoking</input>
+                            </label>
+                            <label for="pref2">
+                            <input id="pref2" type="checkbox">Internet</input>
+                            </label>
+                            <label for="pref3">
+                            <input id="pref3" type="checkbox">Firm Mattress</input>
+                            </label>
+                        </td>
+                    </tr>
+                    <tr id="payment-row">
+                        <th id="heading"><p>Payment Mode</p></th>
+                        <td>
+                            <label for="payment">
+                            <select id="payment">
+                                <option value = "" disabled hidden selected>Select</option>
+                                <option value="credit-card">Credit Card</option>
+                                <option value="debit-card">Debit Card</option>
+                                <option value="paypal">Paypal</option>
+                                <option value="cash">Cash</option>
+                            </label>
+                        </td>
+                    </tr>
+                    <tr id="submit-row">
+                        <td id="submit" colspan="2">
+                            <button type="submit" id="submit-btn">Submit</button>
+                        </td>
+                    </tr>
+                    </table>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

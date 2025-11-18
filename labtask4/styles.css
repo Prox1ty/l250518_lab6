@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-image: url(./colorful-abstract-textured-background-design.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container {
+    margin-top: 20px;
+    background-color: white;
+    width: 80vw;
+    height: 95vh;
+    border-radius: 10px 10px 10px 10px;
+}
+
+.top-box {
+    display: flex;
+    justify-content: end;
+    flex-wrap: wrap;
+    background-color: aquamarine;
+    color: green;
+    height: 10vh;
+    border-radius: 10px 10px 0px 0px;
+    margin-bottom: 20px;
+}
+
+#upper-heading {
+    flex-basis: 100%;
+    text-align: end;
+    padding-right: 20px;
+}
+#lower-heading {
+    flex-basis: 100%;
+    text-align: end;
+    padding-right: 20px;
+}
+
+.bottom-box-wrapper {
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: 30% 70%;
+}
+
+.invisible {
+    width: 25%;
+    margin-right: 20px;
+}
+.inner-box {
+    padding-left: 50px;
+    height: 200px;
+    width: 250px;
+    margin: 20px;
+    background-color: rgb(7, 187, 151);
+    border: 10px solid darkgreen;
+    border-radius: 10px;
+}
+
+.inner-heading {
+    color:rgb(5, 91, 74);
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+
+.right-box {
+    margin-right: 20px;
+    margin-top: 20px;
+    width: 100%;
+    grid-template-rows: repeat(2, auto);
+}
+
+.right-box1 {
+    padding-top: 20px;
+    height: 250px;
+    margin-bottom: 20px;
+    background-color: rgb(151, 246, 240);
+    border-radius: 10px;
+}
+.right-box2 {
+    height: 250px;
+    background-color: rgb(151, 246, 240);
+    border-radius: 10px;
+}
+
+u {
+    text-decoration: dotted underline;
+}
+
+#upper-date {
+    text-align: left;  
+    margin-right: 20px;
+    color: deepskyblue;
+}
+
+#lower-date {
+    text-align: left;  
+    margin-right: 20px;
+    color: deepskyblue;
+}
+
+.right-box1-content {
+    display: flex;
+    
+}
+
+.right-box1-content img {
+    height: 150px;
+    width: 150px;
+    margin-right: 20px;
+}
+
+.right-box1-content p {
+    margin-top: 20px;
+    font-size: 18px;
+    padding: 10px;
+}
+
+.right-box2-content p {
+    margin-top: 20px;
+    font-size: 18px;
+    padding: 10px;
+}
+
+.right-box2-content img {
+    height: 150px;
+    width: 150px;
+    margin-right: 20px;
+}
+
+.right-box2-content {
+    display: flex;
+    
+}
